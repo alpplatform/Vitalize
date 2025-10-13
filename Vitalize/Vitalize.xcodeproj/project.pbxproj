@@ -1,0 +1,994 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		61C099132E9947220013A2ED /* VitalizeAppclip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 61C098EE2E9947200013A2ED /* VitalizeAppclip.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		61C0988D2E9924960013A2ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 61C098742E9924940013A2ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 61C0987B2E9924940013A2ED;
+			remoteInfo = Vitalize;
+		};
+		61C098972E9924960013A2ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 61C098742E9924940013A2ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 61C0987B2E9924940013A2ED;
+			remoteInfo = Vitalize;
+		};
+		61C099002E9947220013A2ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 61C098742E9924940013A2ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 61C098ED2E9947200013A2ED;
+			remoteInfo = VitalizeAppclip;
+		};
+		61C0990A2E9947220013A2ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 61C098742E9924940013A2ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 61C098ED2E9947200013A2ED;
+			remoteInfo = VitalizeAppclip;
+		};
+		61C099112E9947220013A2ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 61C098742E9924940013A2ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 61C098ED2E9947200013A2ED;
+			remoteInfo = VitalizeAppclip;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		61C099182E9947220013A2ED /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				61C099132E9947220013A2ED /* VitalizeAppclip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		61C0987C2E9924940013A2ED /* Vitalize.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vitalize.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		61C0988C2E9924960013A2ED /* VitalizeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VitalizeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		61C098962E9924960013A2ED /* VitalizeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VitalizeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		61C098EE2E9947200013A2ED /* VitalizeAppclip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VitalizeAppclip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		61C098FF2E9947220013A2ED /* VitalizeAppclipTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VitalizeAppclipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		61C099092E9947220013A2ED /* VitalizeAppclipUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VitalizeAppclipUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		61C099142E9947220013A2ED /* Exceptions for "VitalizeAppclip" folder in "VitalizeAppclip" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 61C098ED2E9947200013A2ED /* VitalizeAppclip */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		61C0987E2E9924940013A2ED /* Vitalize */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Vitalize;
+			sourceTree = "<group>";
+		};
+		61C0988F2E9924960013A2ED /* VitalizeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VitalizeTests;
+			sourceTree = "<group>";
+		};
+		61C098992E9924960013A2ED /* VitalizeUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VitalizeUITests;
+			sourceTree = "<group>";
+		};
+		61C098EF2E9947200013A2ED /* VitalizeAppclip */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				61C099142E9947220013A2ED /* Exceptions for "VitalizeAppclip" folder in "VitalizeAppclip" target */,
+			);
+			path = VitalizeAppclip;
+			sourceTree = "<group>";
+		};
+		61C099022E9947220013A2ED /* VitalizeAppclipTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VitalizeAppclipTests;
+			sourceTree = "<group>";
+		};
+		61C0990C2E9947220013A2ED /* VitalizeAppclipUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VitalizeAppclipUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		61C098792E9924940013A2ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098892E9924960013A2ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098932E9924960013A2ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098EB2E9947200013A2ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098FC2E9947220013A2ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C099062E9947220013A2ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		61C098732E9924940013A2ED = {
+			isa = PBXGroup;
+			children = (
+				61C0987E2E9924940013A2ED /* Vitalize */,
+				61C0988F2E9924960013A2ED /* VitalizeTests */,
+				61C098992E9924960013A2ED /* VitalizeUITests */,
+				61C098EF2E9947200013A2ED /* VitalizeAppclip */,
+				61C099022E9947220013A2ED /* VitalizeAppclipTests */,
+				61C0990C2E9947220013A2ED /* VitalizeAppclipUITests */,
+				61C0987D2E9924940013A2ED /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		61C0987D2E9924940013A2ED /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				61C0987C2E9924940013A2ED /* Vitalize.app */,
+				61C0988C2E9924960013A2ED /* VitalizeTests.xctest */,
+				61C098962E9924960013A2ED /* VitalizeUITests.xctest */,
+				61C098EE2E9947200013A2ED /* VitalizeAppclip.app */,
+				61C098FF2E9947220013A2ED /* VitalizeAppclipTests.xctest */,
+				61C099092E9947220013A2ED /* VitalizeAppclipUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		61C0987B2E9924940013A2ED /* Vitalize */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61C098A02E9924960013A2ED /* Build configuration list for PBXNativeTarget "Vitalize" */;
+			buildPhases = (
+				61C098782E9924940013A2ED /* Sources */,
+				61C098792E9924940013A2ED /* Frameworks */,
+				61C0987A2E9924940013A2ED /* Resources */,
+				61C099182E9947220013A2ED /* Embed App Clips */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				61C099122E9947220013A2ED /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				61C0987E2E9924940013A2ED /* Vitalize */,
+			);
+			name = Vitalize;
+			packageProductDependencies = (
+			);
+			productName = Vitalize;
+			productReference = 61C0987C2E9924940013A2ED /* Vitalize.app */;
+			productType = "com.apple.product-type.application";
+		};
+		61C0988B2E9924960013A2ED /* VitalizeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61C098A32E9924960013A2ED /* Build configuration list for PBXNativeTarget "VitalizeTests" */;
+			buildPhases = (
+				61C098882E9924960013A2ED /* Sources */,
+				61C098892E9924960013A2ED /* Frameworks */,
+				61C0988A2E9924960013A2ED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				61C0988E2E9924960013A2ED /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				61C0988F2E9924960013A2ED /* VitalizeTests */,
+			);
+			name = VitalizeTests;
+			packageProductDependencies = (
+			);
+			productName = VitalizeTests;
+			productReference = 61C0988C2E9924960013A2ED /* VitalizeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		61C098952E9924960013A2ED /* VitalizeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61C098A62E9924960013A2ED /* Build configuration list for PBXNativeTarget "VitalizeUITests" */;
+			buildPhases = (
+				61C098922E9924960013A2ED /* Sources */,
+				61C098932E9924960013A2ED /* Frameworks */,
+				61C098942E9924960013A2ED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				61C098982E9924960013A2ED /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				61C098992E9924960013A2ED /* VitalizeUITests */,
+			);
+			name = VitalizeUITests;
+			packageProductDependencies = (
+			);
+			productName = VitalizeUITests;
+			productReference = 61C098962E9924960013A2ED /* VitalizeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		61C098ED2E9947200013A2ED /* VitalizeAppclip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61C099152E9947220013A2ED /* Build configuration list for PBXNativeTarget "VitalizeAppclip" */;
+			buildPhases = (
+				61C098EA2E9947200013A2ED /* Sources */,
+				61C098EB2E9947200013A2ED /* Frameworks */,
+				61C098EC2E9947200013A2ED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				61C098EF2E9947200013A2ED /* VitalizeAppclip */,
+			);
+			name = VitalizeAppclip;
+			packageProductDependencies = (
+			);
+			productName = VitalizeAppclip;
+			productReference = 61C098EE2E9947200013A2ED /* VitalizeAppclip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		61C098FE2E9947220013A2ED /* VitalizeAppclipTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61C099192E9947220013A2ED /* Build configuration list for PBXNativeTarget "VitalizeAppclipTests" */;
+			buildPhases = (
+				61C098FB2E9947220013A2ED /* Sources */,
+				61C098FC2E9947220013A2ED /* Frameworks */,
+				61C098FD2E9947220013A2ED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				61C099012E9947220013A2ED /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				61C099022E9947220013A2ED /* VitalizeAppclipTests */,
+			);
+			name = VitalizeAppclipTests;
+			packageProductDependencies = (
+			);
+			productName = VitalizeAppclipTests;
+			productReference = 61C098FF2E9947220013A2ED /* VitalizeAppclipTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		61C099082E9947220013A2ED /* VitalizeAppclipUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61C0991C2E9947220013A2ED /* Build configuration list for PBXNativeTarget "VitalizeAppclipUITests" */;
+			buildPhases = (
+				61C099052E9947220013A2ED /* Sources */,
+				61C099062E9947220013A2ED /* Frameworks */,
+				61C099072E9947220013A2ED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				61C0990B2E9947220013A2ED /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				61C0990C2E9947220013A2ED /* VitalizeAppclipUITests */,
+			);
+			name = VitalizeAppclipUITests;
+			packageProductDependencies = (
+			);
+			productName = VitalizeAppclipUITests;
+			productReference = 61C099092E9947220013A2ED /* VitalizeAppclipUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		61C098742E9924940013A2ED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					61C0987B2E9924940013A2ED = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					61C0988B2E9924960013A2ED = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 61C0987B2E9924940013A2ED;
+					};
+					61C098952E9924960013A2ED = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 61C0987B2E9924940013A2ED;
+					};
+					61C098ED2E9947200013A2ED = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					61C098FE2E9947220013A2ED = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 61C098ED2E9947200013A2ED;
+					};
+					61C099082E9947220013A2ED = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 61C098ED2E9947200013A2ED;
+					};
+				};
+			};
+			buildConfigurationList = 61C098772E9924940013A2ED /* Build configuration list for PBXProject "Vitalize" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 61C098732E9924940013A2ED;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 61C0987D2E9924940013A2ED /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				61C0987B2E9924940013A2ED /* Vitalize */,
+				61C0988B2E9924960013A2ED /* VitalizeTests */,
+				61C098952E9924960013A2ED /* VitalizeUITests */,
+				61C098ED2E9947200013A2ED /* VitalizeAppclip */,
+				61C098FE2E9947220013A2ED /* VitalizeAppclipTests */,
+				61C099082E9947220013A2ED /* VitalizeAppclipUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		61C0987A2E9924940013A2ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C0988A2E9924960013A2ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098942E9924960013A2ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098EC2E9947200013A2ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098FD2E9947220013A2ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C099072E9947220013A2ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		61C098782E9924940013A2ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098882E9924960013A2ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098922E9924960013A2ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098EA2E9947200013A2ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C098FB2E9947220013A2ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61C099052E9947220013A2ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		61C0988E2E9924960013A2ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 61C0987B2E9924940013A2ED /* Vitalize */;
+			targetProxy = 61C0988D2E9924960013A2ED /* PBXContainerItemProxy */;
+		};
+		61C098982E9924960013A2ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 61C0987B2E9924940013A2ED /* Vitalize */;
+			targetProxy = 61C098972E9924960013A2ED /* PBXContainerItemProxy */;
+		};
+		61C099012E9947220013A2ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 61C098ED2E9947200013A2ED /* VitalizeAppclip */;
+			targetProxy = 61C099002E9947220013A2ED /* PBXContainerItemProxy */;
+		};
+		61C0990B2E9947220013A2ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 61C098ED2E9947200013A2ED /* VitalizeAppclip */;
+			targetProxy = 61C0990A2E9947220013A2ED /* PBXContainerItemProxy */;
+		};
+		61C099122E9947220013A2ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 61C098ED2E9947200013A2ED /* VitalizeAppclip */;
+			targetProxy = 61C099112E9947220013A2ED /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		61C0989E2E9924960013A2ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		61C0989F2E9924960013A2ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		61C098A12E9924960013A2ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Vitalize/VitalizeDebug.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Vitalize/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Vitalize;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitalizecare.Vitalize;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_App_Dev;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		61C098A22E9924960013A2ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Vitalize/Vitalize.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Vitalize/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Vitalize;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitalizecare.Vitalize;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_App_Appstore;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		61C098A42E9924960013A2ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vitalizecare.VitalizeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_App_Dev;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vitalize.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vitalize";
+			};
+			name = Debug;
+		};
+		61C098A52E9924960013A2ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vitalizecare.VitalizeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_App_Dev;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vitalize.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vitalize";
+			};
+			name = Release;
+		};
+		61C098A72E9924960013A2ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vitalizecare.VitalizeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Vitalize;
+			};
+			name = Debug;
+		};
+		61C098A82E9924960013A2ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vitalizecare.VitalizeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Vitalize;
+			};
+			name = Release;
+		};
+		61C099162E9947220013A2ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VitalizeAppclip/VitalizeAppclipDebug.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"VitalizeAppclip/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VitalizeAppclip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Vitalize;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitalizecare.Vitalize.VitalizeAppclip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_Appclip_Dev;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		61C099172E9947220013A2ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VitalizeAppclip/VitalizeAppclip.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"VitalizeAppclip/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VitalizeAppclip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Vitalize;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitalizecare.Vitalize.VitalizeAppclip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_Appclip_Appstore;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		61C0991A2E9947220013A2ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vitalizecare.Vitalize.VitalizeAppclipTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VitalizeAppclip.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VitalizeAppclip";
+			};
+			name = Debug;
+		};
+		61C0991B2E9947220013A2ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vitalizecare.Vitalize.VitalizeAppclipTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VitalizeAppclip.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VitalizeAppclip";
+			};
+			name = Release;
+		};
+		61C0991D2E9947220013A2ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vitalizecare.Vitalize.VitalizeAppclipUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = VitalizeAppclip;
+			};
+			name = Debug;
+		};
+		61C0991E2E9947220013A2ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vitalizecare.Vitalize.VitalizeAppclipUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = VitalizeAppclip;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		61C098772E9924940013A2ED /* Build configuration list for PBXProject "Vitalize" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61C0989E2E9924960013A2ED /* Debug */,
+				61C0989F2E9924960013A2ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		61C098A02E9924960013A2ED /* Build configuration list for PBXNativeTarget "Vitalize" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61C098A12E9924960013A2ED /* Debug */,
+				61C098A22E9924960013A2ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		61C098A32E9924960013A2ED /* Build configuration list for PBXNativeTarget "VitalizeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61C098A42E9924960013A2ED /* Debug */,
+				61C098A52E9924960013A2ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		61C098A62E9924960013A2ED /* Build configuration list for PBXNativeTarget "VitalizeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61C098A72E9924960013A2ED /* Debug */,
+				61C098A82E9924960013A2ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		61C099152E9947220013A2ED /* Build configuration list for PBXNativeTarget "VitalizeAppclip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61C099162E9947220013A2ED /* Debug */,
+				61C099172E9947220013A2ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		61C099192E9947220013A2ED /* Build configuration list for PBXNativeTarget "VitalizeAppclipTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61C0991A2E9947220013A2ED /* Debug */,
+				61C0991B2E9947220013A2ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		61C0991C2E9947220013A2ED /* Build configuration list for PBXNativeTarget "VitalizeAppclipUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61C0991D2E9947220013A2ED /* Debug */,
+				61C0991E2E9947220013A2ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 61C098742E9924940013A2ED /* Project object */;
+}
