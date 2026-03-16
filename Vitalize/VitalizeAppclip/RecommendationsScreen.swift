@@ -14,8 +14,25 @@ struct RecommendationsScreen: View {
         return HealthRecommendationsManager.shared.getRecommendations(for: condition)
     }
     
+    var sources: [Citation] {
+        return HealthRecommendationsManager.shared.referenceSources
+    }
+    
     var body: some View {
         List {
+            // Medical Disclaimer
+            Section {
+                HStack(alignment: .top, spacing: 10) {
+                    Image(systemName: "info.circle.fill")
+                        .foregroundColor(.blue)
+                        .font(.title3)
+                    Text("This information is for educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider before making health decisions.")
+                        .font(.caption)
+                        .foregroundColor(.secondary)
+                }
+                .padding(.vertical, 4)
+            }
+            
             // Symptoms section
             if !recommendations.symptoms.isEmpty {
                 Section(header: Text("Common Symptoms")) {
@@ -78,6 +95,11 @@ struct RecommendationsScreen: View {
                 CareSection(
                     items: recommendations.care
                 )
+            }
+            
+            // Sources & References
+            if !sources.isEmpty {
+                SourcesSection(sources: sources)
             }
             
             // Call to Action for Full App
@@ -196,6 +218,47 @@ struct CareSection: View {
                         Image(systemName: "exclamationmark.shield")
                             .foregroundColor(.blue)
                         Text("Important Care Guidelines ⚠️")
+                            .font(.headline)
+                            .fontWeight(.semibold)
+                    }
+                }
+            )
+        }
+    }
+}
+
+struct SourcesSection: View {
+    let sources: [Citation]
+    @State private var isExpanded = false
+
+    var body: some View {
+        Section {
+            DisclosureGroup(
+                isExpanded: $isExpanded,
+                content: {
+                    ForEach(sources) { citation in
+                        if let url = URL(string: citation.url) {
+                            Link(destination: url) {
+                                HStack(alignment: .top, spacing: 12) {
+                                    Image(systemName: "link")
+                                        .foregroundColor(.blue)
+                                        .font(.caption)
+                                        .padding(.top, 2)
+                                    Text(citation.title)
+                                        .font(.subheadline)
+                                        .foregroundColor(.blue)
+                                        .underline()
+                                }
+                                .padding(.vertical, 4)
+                            }
+                        }
+                    }
+                },
+                label: {
+                    HStack {
+                        Image(systemName: "book.closed.fill")
+                            .foregroundColor(.blue)
+                        Text("Sources & References")
                             .font(.headline)
                             .fontWeight(.semibold)
                     }

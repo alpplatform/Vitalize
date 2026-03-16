@@ -7,6 +7,12 @@
 
 import Foundation
 
+struct Citation: Identifiable {
+    let id = UUID()
+    let title: String
+    let url: String
+}
+
 struct HealthRecommendation: Codable {
     var symptoms: [String]
     var supplements: [String]
@@ -1379,6 +1385,21 @@ class HealthRecommendationsManager {
                 "🚨 SEEK HELP IF: Persistent bone pain"
             ]
         )
+    ]
+
+    // MARK: - Medical Sources & Citations
+
+    let referenceSources: [Citation] = [
+        Citation(title: "World Health Organization (WHO)", url: "https://www.who.int/health-topics"),
+        Citation(title: "MedlinePlus – U.S. National Library of Medicine", url: "https://medlineplus.gov/"),
+        Citation(title: "Mayo Clinic – Health Information", url: "https://www.mayoclinic.org/diseases-conditions"),
+        Citation(title: "National Institutes of Health (NIH)", url: "https://www.nih.gov/health-information"),
+        Citation(title: "Cleveland Clinic – Health Library", url: "https://my.clevelandclinic.org/health"),
+        Citation(title: "Centers for Disease Control and Prevention (CDC)", url: "https://www.cdc.gov/health-topics.html"),
+        Citation(title: "NIH – National Center for Complementary and Integrative Health (NCCIH)", url: "https://www.nccih.nih.gov/health"),
+        Citation(title: "Harvard Health Publishing", url: "https://www.health.harvard.edu/"),
+        Citation(title: "NIH – Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/list-all/"),
+        Citation(title: "WebMD – Health & Wellness", url: "https://www.webmd.com/")
     ]
 }
 
