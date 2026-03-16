@@ -1,0 +1,21 @@
+# Xcode user-specific data
+xcuserdata/
+*.xcuserstate
+
+# Build artifacts
+build/
+DerivedData/
+
+# Dependency manager artifacts
+Pods/
+Carthage/Build/
+.build/
+
+# macOS system files
+.DS_Store
+*.swp
+*~
+
+# Code coverage
+*.gcda
+*.gcno
