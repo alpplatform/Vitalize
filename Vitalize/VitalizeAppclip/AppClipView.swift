@@ -6,22 +6,27 @@
 //
 
 import SwiftUI
+import StoreKit
 
 struct URLParametersView: View {
     @EnvironmentObject var urlHandler: URLParameterHandler
+    @State private var showAppStoreOverlay = false
     
     var body: some View {
         NavigationStack {
             if let condition = urlHandler.healthCondition, urlHandler.hasURL {
-                // Show recommendations for the health condition
                 RecommendationsScreen(condition: condition)
             } else if urlHandler.hasURL {
-                // Show URL details if no condition found
                 URLDetailView()
             } else {
-                // Show welcome screen
                 WelcomeView()
             }
+        }
+        .appStoreOverlay(isPresented: $showAppStoreOverlay) {
+            SKOverlay.AppClipConfiguration(position: .bottom)
+        }
+        .onAppear {
+            showAppStoreOverlay = true
         }
     }
 }
