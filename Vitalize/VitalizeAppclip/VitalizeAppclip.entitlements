@@ -11,5 +11,9 @@
 	<array>
 		<string>$(AppIdentifierPrefix)com.vitalizecare.Vitalize</string>
 	</array>
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.com.vitalizecare.Vitalize</string>
+	</array>
 </dict>
 </plist>

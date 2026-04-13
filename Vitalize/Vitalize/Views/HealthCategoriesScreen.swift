@@ -80,11 +80,11 @@ struct HealthCategoriesScreen: View {
             .searchable(text: $searchText, prompt: "Search conditions...")
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
-                    if !userProfile.selectedConditions.isEmpty {
-                        Button(action: { showMyHealthProfile = true }) {
-                            HStack(spacing: 6) {
-                                Image(systemName: "person.crop.circle.fill")
-                                    .font(.system(size: 22))
+                    Button(action: { showMyHealthProfile = true }) {
+                        HStack(spacing: 6) {
+                            Image(systemName: "person.crop.circle.fill")
+                                .font(.system(size: 22))
+                            if !userProfile.selectedConditions.isEmpty {
                                 Text("\(userProfile.selectedConditions.count)")
                                     .font(.caption)
                                     .fontWeight(.semibold)
