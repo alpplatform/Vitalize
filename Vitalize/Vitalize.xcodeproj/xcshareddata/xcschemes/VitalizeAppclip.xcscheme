@@ -77,7 +77,7 @@
       <EnvironmentVariables>
          <EnvironmentVariable
             key = "_XCAppClipURL"
-            value = "https://www.swroopsingh.com/search?condition=cough"
+            value = "https://vitalizecare.netlify.app/search?condition=cough"
             isEnabled = "NO">
          </EnvironmentVariable>
       </EnvironmentVariables>

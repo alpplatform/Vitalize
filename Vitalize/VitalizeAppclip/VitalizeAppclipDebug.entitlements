@@ -4,7 +4,6 @@
 <dict>
 	<key>com.apple.developer.associated-domains</key>
 	<array>
-		<string>appclips:swroopsingh.com</string>
 		<string>appclips:vitalizecare.netlify.app</string>
 	</array>
 	<key>com.apple.developer.parent-application-identifiers</key>
