@@ -634,7 +634,7 @@
 				CODE_SIGN_ENTITLEMENTS = Vitalize/VitalizeDebug.entitlements;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_ASSET_PATHS = "\"Vitalize/Preview Content\"";
 				DEVELOPMENT_TEAM = "";
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
@@ -671,7 +671,7 @@
 				CODE_SIGN_ENTITLEMENTS = Vitalize/Vitalize.entitlements;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_ASSET_PATHS = "\"Vitalize/Preview Content\"";
 				DEVELOPMENT_TEAM = "";
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
@@ -693,7 +693,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.vitalizecare.Vitalize;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_App_Appstore;
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_App_AppStore_v2;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -786,7 +786,7 @@
 				CODE_SIGN_ENTITLEMENTS = VitalizeAppclip/VitalizeAppclipDebug.entitlements;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_ASSET_PATHS = "\"VitalizeAppclip/Preview Content\"";
 				DEVELOPMENT_TEAM = "";
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
@@ -824,7 +824,7 @@
 				CODE_SIGN_ENTITLEMENTS = VitalizeAppclip/VitalizeAppclip.entitlements;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_ASSET_PATHS = "\"VitalizeAppclip/Preview Content\"";
 				DEVELOPMENT_TEAM = "";
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = SARN7B4USZ;
@@ -847,7 +847,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.vitalizecare.Vitalize.VitalizeAppclip;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_Appclip_Appstore;
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Vitalize_AppClip_AppStore_v2;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
